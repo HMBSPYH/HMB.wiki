@@ -1,0 +1,2 @@
+Welcome to the HMB wiki!Hammxvnqiambibaniiaiazahkolkcallbzskjtehebmhz
+Gaolnsgukvwcqbuayvbabsuehwnikllvacah### j
